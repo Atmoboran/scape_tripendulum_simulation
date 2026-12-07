@@ -424,12 +424,18 @@
       g.fillText(fmtC(v, 0).replace('+', ''), x0 + padL - 6, Y(v));
     }
     g.textAlign = 'center'; g.textBaseline = 'top';
-    const st = tMax > 60 ? 20 : tMax > 30 ? 10 : 5;
-    for (let d = 0; d <= tMax + 1e-9; d += st) {
-      // the last tick carries the unit: "20 Tage"
-      const last = d + st > tMax + 1e-9;
+    // the tick step grows with the run, so the labels never overlap: the
+    // widest label plus a gap must fit between two ticks
+    const px = (w - padL - padR) / tMax;
+    const st = [5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000].find((v) => v * px >= g.measureText(String(tMax)).width + 14) || 10000;
+    const lastD = Math.floor(tMax / st + 1e-9) * st;
+    const unit = lastD + ' ' + t('lab.chartDays'), uw = g.measureText(unit).width;
+    for (let d = 0; d <= lastD; d += st) {
+      // the last tick carries the unit ("20 Tage"); a tick too close to it is left out
+      const last = d === lastD;
+      if (!last && X(d) + g.measureText(String(d)).width / 2 + 8 > X(lastD) + 2 - uw) continue;
       g.textAlign = last ? 'right' : 'center';
-      g.fillText(last ? d + ' ' + t('lab.chartDays') : String(d), last ? X(d) + 2 : X(d), y0 + h - padB + 6);
+      g.fillText(last ? unit : String(d), last ? X(d) + 2 : X(d), y0 + h - padB + 6);
     }
     const line = (vals, col, width) => {
       if (rec.t.length < 2) return;

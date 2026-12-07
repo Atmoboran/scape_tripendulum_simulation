@@ -22,7 +22,8 @@ window.TEXTS.karte = {
   },
 
   spots: {
-    count: n => n === 1 ? '1 Abweichungspunkt' : n + ' Abweichungspunkte',
+    label: 'Punkte',
+    count: n => String(n),
     addAria: 'Weiteren Abweichungspunkt setzen',
     removeAria: 'Letzten Abweichungspunkt entfernen'
   },

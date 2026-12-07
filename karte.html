@@ -72,6 +72,7 @@
 
       <!-- The measurement error in map B: one slider from −1 to +1 °C in
            tenths; 0 in the middle is the control (A and B stay equal). -->
+      <div class="deviation-row">
       <div class="strength">
         <div class="strength-head">
           <label for="delta-range" data-t="karte.delta.label"></label>
@@ -79,11 +80,14 @@
         </div>
         <input type="range" id="delta-range" min="-10" max="10" step="1" value="5">
         <div class="strength-scale" aria-hidden="true"><span data-t="karte.delta.scaleLow"></span><span data-t="karte.delta.scaleMid"></span><span data-t="karte.delta.scaleHigh"></span></div>
-        <div class="spots">
-          <span id="spot-count"></span>
+      </div>
+      <div class="spots">
+        <div class="strength-head"><label data-t="karte.spots.label"></label><output id="spot-count"></output></div>
+        <div class="spot-btns">
           <button type="button" class="btn spot-btn" id="spot-remove" data-t-aria="karte.spots.removeAria">−</button>
           <button type="button" class="btn spot-btn" id="spot-add" data-t-aria="karte.spots.addAria">+</button>
         </div>
+      </div>
       </div>
 
       <div class="info-note" id="controls-help" hidden data-t-html="karte.controlsNote"></div>

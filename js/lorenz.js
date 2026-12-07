@@ -73,7 +73,6 @@
   const roZeit = document.getElementById('ro-zeit') || document.createElement('b');
   const roDist = document.getElementById('ro-dist') || document.createElement('b');
   const roDistLabel = document.getElementById('ro-dist-label') || document.createElement('b');
-  const legend = stageFrame.querySelector('.pick-ctl');
   const hint = SCAPE.badge(stageFrame);
   const tasks = SCAPE.taskDialog('lz-tasks');
   const preciseTimes = document.getElementById('precise-times');
@@ -363,7 +362,6 @@
     ensemble = !ensemble;
     ensembleBtn.classList.toggle('active', ensemble);
     ensembleBtn.setAttribute('aria-pressed', String(ensemble));
-    legend.hidden = ensemble;
     roDistLabel.textContent = ensemble ? t('lorenz.readout.spread') : t('readout.distance');
     reset();
   });
