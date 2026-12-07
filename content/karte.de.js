@@ -59,24 +59,24 @@ window.TEXTS.karte = {
   topics: {
     what: {
       title: 'Was wird hier simuliert?',
-      body: '<p>Ein stark vereinfachtes Modell der Atmosphäre in mittleren Breiten, wie über Europa: zwei übereinanderliegende Luftschichten auf einer rotierenden Erde (das „Zweischichtenmodell“ von Norman Phillips, 1956 – das erste Modell, mit dem ein Computer Wetter von selbst entstehen ließ).</p>' +
-        '<p>Im Süden ist es warm, im Norden kalt. Dieser Temperaturunterschied treibt in der Höhe einen Westwind an – und er ist <b>instabil</b>: Von selbst bilden sich Wellen und Wirbel, die warme Luft nach Norden und kalte nach Süden tragen. Das sind die Hoch- und Tiefdruckgebiete unserer Breiten in ihrer einfachsten Form.</p>' +
-        '<p>Gerechnet wird auf einem Gitter von 64 × 32 Punkten über ein Gebiet von 16 000 × 8000 km, alle 7,5 Minuten Modellzeit ein Schritt – alles im Browser, auf jedem Gerät exakt gleich.</p>'
+      body: '<p>Ein <b>stark vereinfachtes Modell der Atmosphäre</b> in mittleren Breiten, wie über Europa: <b>zwei übereinanderliegende Luftschichten</b> auf einer rotierenden Erde – das <b>Zweischichtenmodell</b> von Norman Phillips (1956), das erste Modell, mit dem ein Computer Wetter von selbst entstehen ließ.</p>' +
+        '<p>Im <b>Süden</b> ist es <b>warm</b>, im <b>Norden kalt</b>. Dieser Temperaturunterschied treibt in der Höhe einen <b>Westwind</b> an – und er ist <b>instabil</b>: Von selbst bilden sich <b>Wellen und Wirbel</b>, die warme Luft nach Norden und kalte nach Süden tragen. Das sind die <b>Hoch- und Tiefdruckgebiete</b> unserer Breiten in ihrer einfachsten Form.</p>' +
+        '<p>Gerechnet wird auf einem <b>Gitter von 64 × 32 Punkten</b> über ein Gebiet von 16 000 × 8000 km, alle <b>7,5 Minuten Modellzeit</b> ein Schritt – alles im Browser, auf jedem Gerät <b>exakt gleich</b>.</p>'
     },
     shows: {
       title: 'Was zeigt das Experiment – und was nicht?',
-      body: '<p><b>Es zeigt:</b> Selbst wenn man die Naturgesetze genau kennt und exakt rechnet, wächst ein winziger Unterschied in den <b>Anfangsbedingungen</b> immer weiter – bis zwei Wetterlagen entstehen, die nichts mehr miteinander zu tun haben. Das Modell ist <b>deterministisch</b> (gleicher Anfang, gleiches Ergebnis – probier den Neustart) und trotzdem nur begrenzt vorhersagbar. Das ist <b>Chaos</b>.</p>' +
-        '<p><b>Es zeigt nicht:</b> eine echte Wettervorhersage. Die Karte ist eine schematische Region ohne Länder, Meere und Berge; links und rechts schließt sie aneinander an wie ein Band um die Erde. Es gibt keine Feuchtigkeit, keine Wolken, keinen Regen. Die Temperaturen sind Abweichungen vom Mittel in etwa 5 km Höhe, aus dem Modell umgerechnet – grobe Werte, keine Messungen.</p>'
-    },
-    weather: {
-      title: 'Was heißt das für die Wettervorhersage?',
-      body: '<p>Jede <b>Wettervorhersage</b> beginnt mit einer Messung des heutigen Zustands der Atmosphäre – und keine Messung ist perfekt. Das <b>Modell</b> rechnet diesen kleinen Fehler mit in die Zukunft, wo er wächst, wie du es hier siehst.</p>' +
-        '<p>Darum rechnen Wetterdienste dieselbe Vorhersage viele Male mit leicht veränderten Anfangszuständen (ein <b>Ensemble</b>). Liegen die Ergebnisse nah beieinander, ist die Vorhersage sicher; laufen sie auseinander, gibt man Wahrscheinlichkeiten an. Nach etwa zwei Wochen sind alle Läufe so verschieden, dass sich das Wetter eines bestimmten Tages nicht mehr vorhersagen lässt.</p>'
+      body: '<p><b>Es zeigt:</b> Selbst wenn man die Naturgesetze genau kennt und exakt rechnet, <b>wächst ein winziger Unterschied</b> in den <b>Anfangsbedingungen</b> immer weiter – bis zwei Wetterlagen entstehen, die <b>nichts mehr miteinander zu tun</b> haben. Das Modell ist <b>deterministisch</b> (gleicher Anfang, gleiches Ergebnis – probier den Neustart) und trotzdem nur <b>begrenzt vorhersagbar</b>. Das ist <b>Chaos</b>.</p>' +
+        '<p><b>Es zeigt nicht:</b> eine <b>echte Wettervorhersage</b>. Die Karte ist eine <b>schematische Region</b> ohne Länder, Meere und Berge; links und rechts schließt sie aneinander an wie ein Band um die Erde. Es gibt <b>keine Feuchtigkeit, keine Wolken, keinen Regen</b>. Die Temperaturen sind Abweichungen vom Mittel in etwa <b>5 km Höhe</b>, aus dem Modell umgerechnet – <b>grobe Werte, keine Messungen</b>.</p>'
     },
     measure: {
       title: 'Ist das wirklich Chaos – oder nur ein Rechenfehler?',
-      body: '<p>Beide Karten werden exakt gleich gerechnet: Startet man B ohne warmen Fleck, bleiben A und B auf jeder Stelle hinter dem Komma gleich. Der Unterschied kommt also nur von der Störung.</p>' +
-        '<p>In Testrechnungen wächst der Unterschied immer mit derselben Verdopplungszeit von etwa anderthalb Tagen – so, wie man es auch für echte Wettermodelle schätzt – egal wie klein er anfangs ist, egal wo er sitzt, und auch mit halbem Zeitschritt. Mit schwächerem Temperaturgefälle entstehen dagegen keine Wirbel, und der Unterschied wächst nicht. Die Einzelheiten stehen in der Dokumentation im Ordner <i>docs</i>.</p>'
+      body: '<p>Beide Karten werden <b>exakt gleich gerechnet</b>: Startet man B <b>ohne Abweichung</b>, bleiben A und B auf <b>jeder Stelle hinter dem Komma gleich</b>. Der Unterschied kommt also <b>nur von der Abweichung</b>.</p>' +
+        '<p>In Testrechnungen wächst der Unterschied immer mit derselben <b>Verdopplungszeit von etwa anderthalb Tagen</b> – so, wie man es auch für echte Wettermodelle schätzt –, <b>egal wie klein</b> er anfangs ist, <b>egal wo</b> er sitzt und auch mit <b>halbem Zeitschritt</b>. Mit <b>schwächerem Temperaturgefälle</b> entstehen dagegen keine Wirbel, und der Unterschied <b>wächst nicht</b>. Die Einzelheiten stehen in der Dokumentation im Ordner <i>docs</i>.</p>'
+    },
+    weather: {
+      title: 'Was heißt das für die Wettervorhersage?',
+      body: '<p>Jede <b>Wettervorhersage</b> beginnt mit einer <b>Messung</b> des heutigen Zustands der Atmosphäre – und <b>keine Messung ist perfekt</b>. Das <b>Modell</b> rechnet diesen kleinen Fehler mit in die Zukunft, wo er <b>wächst</b>, wie du es hier siehst.</p>' +
+        '<p>Darum rechnen Wetterdienste dieselbe Vorhersage <b>viele Male</b> mit leicht veränderten Anfangszuständen – ein <b>Ensemble</b>. Liegen die Ergebnisse <b>nah beieinander</b>, ist die Vorhersage sicher; <b>laufen sie auseinander</b>, gibt man <b>Wahrscheinlichkeiten</b> an. Nach etwa <b>zwei Wochen</b> sind alle Läufe so verschieden, dass sich das Wetter eines bestimmten Tages <b>nicht mehr vorhersagen</b> lässt.</p>'
     }
   }
 };

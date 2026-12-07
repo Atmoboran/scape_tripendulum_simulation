@@ -63,37 +63,36 @@ window.TEXTS.lorenz = {
   topics: {
     what: {
       title: 'Was ist der Lorenz-Attraktor?',
-      body: '<p>1963 suchte der Meteorologe <b>Edward N. Lorenz</b> am Massachusetts Institute of Technology nach dem einfachsten Wettermodell, das noch „wie Wetter“ aussieht. Er nahm eine Luftschicht, die unten erwärmt wird – warme Luft steigt auf, kühle sinkt ab – und kürzte die Strömung auf drei Zahlen zusammen: wie stark die Luft umwälzt und wie sich die Temperatur verteilt. Übrig blieben drei kurze Gleichungen:</p>' +
+      body: '<p>1963 suchte der Meteorologe <b>Edward N. Lorenz</b> am Massachusetts Institute of Technology nach dem <b>einfachsten Wettermodell</b>, das noch „wie Wetter“ aussieht. Er nahm eine <b>Luftschicht, die unten erwärmt wird</b> – warme Luft steigt auf, kühle sinkt ab – und kürzte die Strömung auf <b>drei Zahlen</b> zusammen: wie stark die Luft umwälzt und wie sich die Temperatur verteilt. Übrig blieben <b>drei kurze Gleichungen</b>:</p>' +
         '<p class="formula">dx/dt = 10 · (y − x)<br>dy/dt = x · (28 − z) − y<br>dz/dt = x · y − 8/3 · z</p>' +
-        '<p>Der Punkt (x, y, z) zeichnet im Bild seine Bahn. Er kreist um zwei Zentren – die beiden „Flügel“ – und springt unregelmäßig zwischen ihnen hin und her. Er wiederholt sich nie genau und verlässt doch nie diese Form. So eine Form heißt <b>seltsamer Attraktor</b>.</p>'
-    },
-    shape: {
-      title: 'Was zeigt der Schmetterling?',
-      body: '<p><b>Die hellgraue Linie</b> ist eine einzige, sehr lange Bahn des Modells: Ein Punkt wurde viele tausend Schritte durch die Gleichungen geschickt, und jede Stelle, an der er war, ist eingezeichnet. Nach kurzer Zeit landet jeder Startpunkt auf dieser Form und bleibt für immer darauf – darum heißt sie <b>Attraktor</b> („Anzieher“). Rot und Blau laufen also immer auf diesen grauen Bahnen entlang; die Linie zeigt, welche Wetterlagen in diesem Modell überhaupt möglich sind, aber nicht, wann welche kommt.</p>' +
-        '<p>Der Schmetterling ist zunächst eine geometrische Darstellung des Systems. Er zeigt, dass sich die Entwicklung des Systems bevorzugt in zwei Bereichen abspielt, zwischen denen es immer wieder wechselt. Seine Bahn ist weder eine geschlossene Schleife noch eine völlig ungeordnete Bewegung: Sie ist <b>strukturiert, aber nicht periodisch</b>.</p>' +
-        '<p>Daraus ergibt sich eine wichtige Erkenntnis. Ein System kann gleichzeitig drei Eigenschaften besitzen:</p>' +
-        '<ul><li>Es folgt festen Regeln.</li><li>Es erzeugt komplizierte, nicht periodische Bewegungen.</li><li>Seine langfristige Entwicklung ist empfindlich gegenüber kleinen Anfangsunterschieden.</li></ul>' +
-        '<p>Man kann die gesamte Idee auf einen einzigen Gedanken reduzieren:</p>' +
-        '<p class="formula"><b>Vorhersagbarkeit und Gesetzmäßigkeit sind nicht dasselbe.</b></p>' +
-        '<p>Ein System kann vollständig durch mathematische Regeln beschrieben sein und trotzdem langfristig schwer vorherzusagen bleiben. Das Lorenz-Modell ist dafür ein besonders anschauliches Beispiel: Die drei Variablen x, y und z entwickeln sich nach festen Gleichungen. Dennoch entsteht eine Bewegung, deren konkreter Verlauf empfindlich von den Anfangsbedingungen abhängt.</p>' +
-        '<p>Das System ist also nicht regellos. Es ist vielmehr ein Beispiel dafür, wie aus einfachen Regeln komplexes Verhalten entstehen kann.</p>'
+        '<p>Der Punkt (x, y, z) zeichnet im Bild seine <b>Bahn</b>. Er kreist um <b>zwei Zentren</b> – die beiden „Flügel“ – und springt <b>unregelmäßig</b> zwischen ihnen hin und her. Er <b>wiederholt sich nie</b> genau und verlässt doch nie diese Form. So eine Form heißt <b>seltsamer Attraktor</b>.</p>'
     },
     variables: {
       title: 'Was bedeuten x, y und z – ist das die Temperatur?',
-      body: '<ul><li><b>x</b> beschreibt die idealisierte Luftzirkulation.</li><li><b>y</b> beschreibt einen Anteil der Temperaturverteilung, der mit der Zirkulation gekoppelt ist.</li><li><b>z</b> beschreibt einen weiteren Anteil der Temperaturstruktur.</li></ul>' +
-        '<p>Keine der drei Variablen ist für sich genommen einfach die Temperatur der Luft. Erst ihr Zusammenspiel bildet die Dynamik des Modells ab.</p>' +
-        '<p>Das ist auch der Grund, weshalb der Lorenz-Attraktor nicht einfach eine Grafik der Temperaturentwicklung ist. Er zeigt die gesamte Entwicklung des modellierten Systems in einem dreidimensionalen <b>Zustandsraum</b>: Jeder Punkt im Bild ist ein vollständiger Zustand des Modellwetters.</p>'
+      body: '<ul><li><b>x</b> beschreibt die idealisierte <b>Luftzirkulation</b>.</li><li><b>y</b> beschreibt einen Anteil der <b>Temperaturverteilung</b>, der mit der Zirkulation gekoppelt ist.</li><li><b>z</b> beschreibt einen weiteren Anteil der <b>Temperaturstruktur</b>.</li></ul>' +
+        '<p><b>Keine der drei</b> Variablen ist für sich genommen einfach die Temperatur der Luft. Erst ihr <b>Zusammenspiel</b> bildet die Dynamik des Modells ab.</p>' +
+        '<p>Darum ist der Lorenz-Attraktor auch keine Grafik der Temperaturentwicklung. Er zeigt das ganze Modell in einem dreidimensionalen <b>Zustandsraum</b>: <b>Jeder Punkt im Bild ist ein vollständiger Zustand</b> des Modellwetters.</p>'
+    },
+    shape: {
+      title: 'Was zeigt der Schmetterling?',
+      body: '<p><b>Die hellgraue Linie</b> ist eine einzige, <b>sehr lange Bahn</b> des Modells: Ein Punkt wurde viele tausend Schritte durch die Gleichungen geschickt, und jede Stelle, an der er war, ist eingezeichnet. Nach kurzer Zeit landet <b>jeder Startpunkt</b> auf dieser Form und bleibt für immer darauf – darum heißt sie <b>Attraktor</b> („Anzieher“).</p>' +
+        '<p>Rot und Blau laufen also immer auf diesen grauen Bahnen entlang. Die Linie zeigt, <b>welche Wetterlagen</b> in diesem Modell überhaupt möglich sind – aber <b>nicht, wann welche kommt</b>.</p>' +
+        '<p>Die Bahn ist weder eine geschlossene Schleife noch eine völlig ungeordnete Bewegung: Sie ist <b>strukturiert, aber nicht periodisch</b>. Das Modell zeigt damit drei Eigenschaften gleichzeitig:</p>' +
+        '<ul><li>Es folgt <b>festen Regeln</b>.</li><li>Es erzeugt <b>komplizierte, nicht periodische</b> Bewegungen.</li><li>Seine langfristige Entwicklung ist <b>empfindlich gegenüber kleinen Anfangsunterschieden</b>.</li></ul>' +
+        '<p>Zusammengefasst:</p>' +
+        '<p class="formula"><b>Vorhersagbarkeit und Gesetzmäßigkeit sind nicht dasselbe.</b></p>' +
+        '<p>Das System ist <b>nicht regellos</b> – es ist ein Beispiel dafür, wie aus <b>einfachen Regeln komplexes Verhalten</b> entsteht.</p>'
     },
     butterfly: {
       title: 'Woher kommt der Name Schmetterlingseffekt?',
-      body: '<p>Lorenz wollte eine Rechnung wiederholen und tippte die Zwischenwerte vom Ausdruck ab – gerundet auf drei statt sechs Stellen, etwa 0,506 statt 0,506127. Die neue Rechnung lief erst gleich, dann immer weiter auseinander, bis sie ein völlig anderes Wetter zeigte. Der winzige Rundungsfehler war gewachsen, genau wie bei Rot und Blau.</p>' +
-        '<p>1972 gab Lorenz einem Vortrag den Titel: „Kann der Flügelschlag eines Schmetterlings in Brasilien einen Tornado in Texas auslösen?“ Seitdem heißt die empfindliche Abhängigkeit von den Anfangsbedingungen <b>Schmetterlingseffekt</b>. Dass der Attraktor selbst wie ein Schmetterling aussieht, ist ein schöner Zufall.</p>'
+      body: '<p>Lorenz wollte eine Rechnung wiederholen und tippte die Zwischenwerte vom Ausdruck ab – <b>gerundet auf drei statt sechs Stellen</b>, etwa 0,506 statt 0,506127. Die neue Rechnung lief erst gleich, dann <b>immer weiter auseinander</b>, bis sie ein völlig anderes Wetter zeigte. Der <b>winzige Rundungsfehler</b> war gewachsen – genau wie bei Rot und Blau.</p>' +
+        '<p>1972 gab Lorenz einem Vortrag den Titel: <b>„Kann der Flügelschlag eines Schmetterlings in Brasilien einen Tornado in Texas auslösen?“</b> Seitdem heißt die empfindliche Abhängigkeit von den Anfangsbedingungen <b>Schmetterlingseffekt</b>. Dass der Attraktor selbst wie ein Schmetterling aussieht, ist ein <b>schöner Zufall</b>.</p>'
     },
     ensemble: {
       title: 'Wie gehen Wetterdienste damit um?',
-      body: '<p>Weil jede Messung ein wenig ungenau ist, rechnen Wetterdienste nicht nur eine Vorhersage, sondern Dutzende – jede mit einem leicht veränderten Start. Dieses <b>Ensemble</b> ist die Wolke im Bild.</p>' +
-        '<p>Bleiben die Vorhersagen nah beieinander, ist das Wetter gut vorhersagbar. Laufen sie auseinander, wird die Vorhersage unsicher – daraus entstehen Angaben wie „70 Prozent Regenwahrscheinlichkeit“. Nach etwa zwei Wochen ist die Wolke so weit gestreut, dass sich das Wetter eines einzelnen Tages nicht mehr vorhersagen lässt.</p>' +
-        '<p>Das Klima dagegen – die Form des Attraktors – bleibt berechenbar: Wo sich der Punkt aufhalten kann, weiß man genau. Nur nicht, wann er wo ist.</p>'
+      body: '<p>Weil jede Messung ein wenig ungenau ist, rechnen Wetterdienste nicht nur eine Vorhersage, sondern <b>Dutzende</b> – jede mit einem <b>leicht veränderten Start</b>. Dieses <b>Ensemble</b> ist die Wolke im Bild.</p>' +
+        '<p>Bleiben die Vorhersagen <b>nah beieinander</b>, ist das Wetter gut vorhersagbar. <b>Laufen sie auseinander</b>, wird die Vorhersage unsicher – daraus entstehen Angaben wie <b>„70 Prozent Regenwahrscheinlichkeit“</b>. Nach etwa <b>zwei Wochen</b> ist die Wolke so weit gestreut, dass sich das Wetter eines einzelnen Tages nicht mehr vorhersagen lässt.</p>' +
+        '<p>Das <b>Klima</b> dagegen – die Form des Attraktors – bleibt berechenbar: <b>Wo</b> sich der Punkt aufhalten kann, weiß man genau. Nur nicht, <b>wann</b> er wo ist.</p>'
     }
   }
 };

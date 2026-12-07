@@ -143,15 +143,18 @@ window.TEXTS = {
   topics: {
     what: {
       title: 'Was ist ein Mehrfachpendel?',
-      body: '<p>Hängt man ein zweites Pendel an das Ende eines ersten – oder gleich ein drittes und viertes daran –, entsteht eines der einfachsten chaotischen Systeme der Physik. Ein einzelnes Pendel schwingt vorhersagbar hin und her. Mehrere gekoppelte Pendel dagegen taumeln, überschlagen sich und wechseln unregelmäßig zwischen ruhigem Schwingen und wilden Drehungen – obwohl die Bewegungsgleichungen genau bekannt sind. Was fehlt, ist nicht die Formel, sondern die Vorhersagbarkeit.</p>'
+      body: '<p>Hängt man ein zweites Pendel an das Ende eines ersten – oder gleich ein drittes und viertes daran –, entsteht eines der <b>einfachsten chaotischen Systeme</b> der Physik.</p>' +
+        '<p>Ein <b>einzelnes Pendel</b> schwingt vorhersagbar hin und her. <b>Mehrere gekoppelte Pendel</b> dagegen taumeln, überschlagen sich und wechseln unregelmäßig zwischen ruhigem Schwingen und wilden Drehungen – obwohl die <b>Bewegungsgleichungen genau bekannt</b> sind. Was fehlt, ist nicht die Formel, sondern die <b>Vorhersagbarkeit</b>.</p>'
     },
     weather: {
-      title: 'Was hat das mit dem Wetter zu tun?',
-      body: '<p>Der Grund heißt <b>sensitive Abhängigkeit von den Anfangsbedingungen</b> – bekannt als Schmetterlingseffekt. Starten zwei fast gleiche Pendel mit einem winzigen Unterschied, wächst dieser Unterschied mit jeder Schwingung. Nach wenigen Sekunden bewegen sich beide völlig unabhängig voneinander.</p><p>Genau das begrenzt Wettervorhersagen: Den Zustand der Atmosphäre kann man nie ganz genau messen, und diese kleine Unsicherheit wächst mit der Zeit. Deshalb werden Vorhersagen nach einigen Tagen unsicherer – egal wie stark der Supercomputer ist.</p>'
+      title: 'Warum trennen sich Rot und Blau – und was hat das mit dem Wetter zu tun?',
+      body: '<p>Der Grund heißt <b>sensitive Abhängigkeit von den Anfangsbedingungen</b> – bekannt als <b>Schmetterlingseffekt</b>. Starten zwei fast gleiche Pendel mit einem <b>winzigen Unterschied</b>, <b>wächst</b> dieser Unterschied mit jeder Schwingung. Nach wenigen Sekunden bewegen sich beide <b>völlig unabhängig</b> voneinander.</p>' +
+        '<p>Genau das begrenzt <b>Wettervorhersagen</b>: Den Zustand der Atmosphäre kann man <b>nie ganz genau messen</b>, und diese kleine Unsicherheit wächst mit der Zeit. Deshalb werden Vorhersagen nach einigen Tagen unsicherer – <b>egal wie stark der Supercomputer</b> ist.</p>'
     },
     energy: {
       title: 'Warum bleibt es manchmal ruhig?',
-      body: '<p>Entscheidend ist die Energie im System. Lenkst du beide Pendel nur wenig aus, bleiben Rot und Blau erstaunlich ähnlich: Bei kleinen Auslenkungen verhält sich ein Mehrfachpendel fast wie ein einfaches Pendel – kleine Unterschiede bleiben klein. Erst wenn sich die Massen überschlagen können, wird die Bewegung chaotisch.</p><p>Auch das gibt es beim Wetter: Bei ruhigen, stabilen Lagen – etwa einem großen Hochdruckgebiet – bleiben Vorhersagen länger zuverlässig. Bei Stürmen und wechselhaftem Wetter wächst dieselbe kleine Unsicherheit viel schneller.</p>'
+      body: '<p>Entscheidend ist die <b>Energie</b> im System. Lenkst du beide Pendel nur <b>wenig aus</b>, bleiben Rot und Blau erstaunlich ähnlich: Bei kleinen Auslenkungen verhält sich ein Mehrfachpendel fast wie ein einfaches Pendel – <b>kleine Unterschiede bleiben klein</b>. Erst wenn sich die Massen <b>überschlagen</b> können, wird die Bewegung chaotisch.</p>' +
+        '<p>Auch das gibt es beim Wetter: Bei <b>ruhigen, stabilen Lagen</b> – etwa einem großen Hochdruckgebiet – bleiben Vorhersagen <b>länger zuverlässig</b>. Bei <b>Stürmen und wechselhaftem Wetter</b> wächst dieselbe kleine Unsicherheit viel schneller.</p>'
     }
   }
 };
